@@ -4,38 +4,45 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AmandArtes | Crochê</title>
+<title>AMAND.ARTESS | Crochê</title>
+
 <style>
 :root {
   --fundo:#F5EBDD;
   --marrom:#79565A;
-  --verde:#C58F91;
+  --rosa:#C58F91;
   --texto:#594447;
   --branco:#FFFAF7;
 }
+
 * { box-sizing:border-box; }
+
 body {
   margin:0;
   background:var(--fundo);
   color:var(--texto);
   font-family:Georgia,serif;
 }
+
 header {
   text-align:center;
   padding:30px 15px;
-  background:#E8D6D2;2
+  background:#E8D6D2;
 }
+
 header h1 {
   margin:0;
   color:var(--marrom);
   font-size:32px;
   letter-spacing:3px;
 }
+
 header p {
   font-family:Arial,sans-serif;
   font-size:12px;
   letter-spacing:2px;
 }
+
 nav {
   display:flex;
   justify-content:center;
@@ -45,25 +52,42 @@ nav {
   font-family:Arial,sans-serif;
   font-size:13px;
 }
-nav a { color:var(--marrom); text-decoration:none; }
+
+nav a {
+  color:var(--marrom);
+  text-decoration:none;
+}
+
 .hero {
   text-align:center;
   padding:65px 20px;
   background:linear-gradient(135deg,#e4d6c1,#f7f2e9);
 }
-.hero h2 { font-size:32px; margin:0 0 15px; }
+
+.hero h2 {
+  font-size:32px;
+  margin:0 0 15px;
+}
+
 .hero p { line-height:1.7; }
+
 .hero button,.add,.checkout {
   border:0;
-  background:var(--verde);
+  background:var(--rosa);
   color:white;
   padding:14px 22px;
   border-radius:5px;
   font-size:15px;
   cursor:pointer;
 }
+
 section { padding:35px 18px; }
-.section-title { text-align:center; color:var(--marrom); }
+
+.section-title {
+  text-align:center;
+  color:var(--marrom);
+}
+
 #products {
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
@@ -71,27 +95,81 @@ section { padding:35px 18px; }
   max-width:850px;
   margin:auto;
 }
+
 .product {
   background:var(--branco);
   border-radius:9px;
   overflow:hidden;
-  padding-bottom:14px;
+  padding-bottom:16px;
   text-align:center;
 }
+
 .product img {
   width:100%;
   aspect-ratio:1/1;
   object-fit:cover;
 }
-.product h3 { font-size:17px; }
-.product p { font-family:Arial,sans-serif; font-size:13px; }
-.add { padding:10px 13px; font-size:13px; }
+
+.product h3 {
+  font-size:17px;
+  padding:0 8px;
+}
+
+.product p {
+  font-family:Arial,sans-serif;
+  font-size:13px;
+}
+
+.product-price {
+  color:var(--marrom);
+  font-size:19px !important;
+  font-weight:bold;
+}
+
+.product-stock {
+  color:#55765A;
+  font-weight:bold;
+}
+
+.product-colors {
+  color:var(--texto);
+}
+
+.add {
+  padding:10px 13px;
+  font-size:13px;
+}
+
+.add:disabled {
+  background:#aaa;
+  cursor:not-allowed;
+}
+
+.placeholder {
+  aspect-ratio:1/1;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:15px;
+  background:#E8D6D2;
+  color:var(--marrom);
+  font-family:Arial,sans-serif;
+  font-size:14px;
+}
+
+.placeholder span {
+  font-size:38px;
+}
+
 .empty {
   text-align:center;
   grid-column:1/-1;
   padding:30px 12px;
   line-height:1.7;
 }
+
 #cart {
   position:fixed;
   right:12px;
@@ -103,7 +181,9 @@ section { padding:35px 18px; }
   padding:15px 22px;
   font-size:15px;
   box-shadow:0 3px 12px #0003;
+  cursor:pointer;
 }
+
 #panel {
   display:none;
   position:fixed;
@@ -113,6 +193,7 @@ section { padding:35px 18px; }
   justify-content:center;
   align-items:flex-end;
 }
+
 .cart-box {
   background:var(--branco);
   width:100%;
@@ -122,6 +203,7 @@ section { padding:35px 18px; }
   border-radius:18px 18px 0 0;
   padding:22px;
 }
+
 .cart-row {
   display:flex;
   justify-content:space-between;
@@ -130,29 +212,45 @@ section { padding:35px 18px; }
   border-bottom:1px solid #ddd;
   font-family:Arial,sans-serif;
 }
+
 .cart-row button {
   border:0;
   background:#eee3d5;
   padding:5px 9px;
+  cursor:pointer;
 }
-.checkout { width:100%; margin-top:15px; }
-.close { float:right; background:none; border:0; font-size:22px; }
+
+.checkout {
+  width:100%;
+  margin-top:15px;
+}
+
+.close {
+  float:right;
+  background:none;
+  border:0;
+  font-size:22px;
+  cursor:pointer;
+}
+
 footer {
   text-align:center;
   background:#e9dfcf;
   padding:30px 15px;
   line-height:1.8;
 }
+
 @media(min-width:650px) {
   #products { grid-template-columns:repeat(3,1fr); }
   .hero h2 { font-size:42px; }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <h1>AmandArtes</h1>
+  <h1>AMAND.ARTESS</h1>
   <p>CROCHÊ • ARTESANAL • EXCLUSIVO</p>
 </header>
 
@@ -164,9 +262,12 @@ footer {
 
 <div class="hero" id="inicio">
   <h2>Bem-vindo à AMAND.ARTESS!</h2>
-  <p>Peças artesanais feitas em crochê.<br>
-  Encontre sua próxima peça favorita!</p>
+  <p>
+    Peças artesanais feitas em crochê.<br>
+    Encontre sua próxima peça favorita!
+  </p>
   <p>🌿 Somente peças disponíveis para pronta entrega.</p>
+
   <button onclick="document.getElementById('catalogo').scrollIntoView({behavior:'smooth'})">
     Conhecer produtos
   </button>
@@ -182,11 +283,13 @@ footer {
   <h2 class="section-title">Fale conosco</h2>
   <p>Gostou de alguma peça? Entre em contato!</p>
   <a href="https://wa.me/556984257798"
-  style="color:var(--verde)">Conversar pelo WhatsApp</a>
+     style="color:var(--rosa)">
+    Conversar pelo WhatsApp
+  </a>
 </section>
 
 <footer>
-  <strong>AmandArtes</strong><br>
+  <strong>AMAND.ARTESS</strong><br>
   Crochê feito à mão.<br>
   Obrigada pela visita! ❤️
 </footer>
@@ -197,10 +300,15 @@ footer {
 
 <div id="panel" onclick="closeCart(event)">
   <div class="cart-box">
-    <button class="close" onclick="document.getElementById('panel').style.display='none'">×</button>
+    <button class="close"
+      onclick="document.getElementById('panel').style.display='none'">
+      ×
+    </button>
+
     <h2>Minha sacola</h2>
     <div id="items"></div>
     <h3 id="total">Total: R$ 0,00</h3>
+
     <button class="checkout" onclick="finishOrder()">
       Finalizar pelo WhatsApp
     </button>
@@ -208,13 +316,24 @@ footer {
 </div>
 
 <script>
-// Nossos produtos serão cadastrados nesta lista.
-const products = [];
+
+// CADASTRO DOS PRODUTOS
+const products = [
+  {
+    id:1,
+    name:"Jogo de Tapete Modelo Folha",
+    price:260,
+    stock:2,
+    colors:"Verde e bege",
+    image:""
+  }
+];
 
 let cart = [];
 
 const money = value => value.toLocaleString('pt-BR',{
-  style:'currency',currency:'BRL'
+  style:'currency',
+  currency:'BRL'
 });
 
 function renderProducts() {
@@ -224,34 +343,68 @@ function renderProducts() {
     area.innerHTML = `
       <div class="empty">
         <h3>🌿 Novidades em breve!</h3>
-        Estamos preparando nosso catálogo.<br>
-        Volte em breve para conhecer nossas peças.
+        Estamos preparando nosso catálogo.
       </div>`;
     return;
   }
 
   area.innerHTML = products.map((p,i) => `
     <article class="product">
-      <img src="${p.image}" alt="${p.name}">
+
+      ${p.image
+        ? `<img src="${p.image}" alt="${p.name}">`
+        : `<div class="placeholder">
+             <span>🧶</span>
+             Foto do produto em breve
+           </div>`
+      }
+
       <h3>${p.name}</h3>
-      <p>${money(p.price)}</p>
-      <button class="add" onclick="addToCart(${i})">
+
+      <p class="product-colors">
+        Cores: ${p.colors}
+      </p>
+
+      <p class="product-price">
+        ${money(p.price)}
+      </p>
+
+      <p class="product-stock">
+        ${p.stock > 0
+          ? `Disponível: ${p.stock} jogos`
+          : 'Esgotado'
+        }
+      </p>
+
+      <button class="add"
+        onclick="addToCart(${i})"
+        ${p.stock === 0 ? 'disabled' : ''}>
         Adicionar à sacola
       </button>
+
     </article>
   `).join('');
 }
 
 function addToCart(index) {
   const p = products[index];
-  const found = cart.find(item => item.name === p.name);
+  const found = cart.find(item => item.id === p.id);
 
   if (found) {
-    if(found.qty < p.stock) found.qty++;
-    else { alert('Quantidade disponível esgotada.'); return; }
+    if(found.qty < p.stock) {
+      found.qty++;
+    } else {
+      alert('Quantidade disponível esgotada.');
+      return;
+    }
   } else {
+    if(p.stock <= 0) {
+      alert('Produto esgotado.');
+      return;
+    }
     cart.push({...p,qty:1});
   }
+
   renderCart();
   alert('Produto adicionado à sacola!');
 }
@@ -263,12 +416,20 @@ function renderCart() {
   document.getElementById('items').innerHTML =
     cart.length ? cart.map((p,i)=>`
       <div class="cart-row">
-        <span>${p.name}<br>${money(p.price)} × ${p.qty}</span>
-        <button onclick="removeItem(${i})">Remover</button>
+        <span>
+          ${p.name}<br>
+          ${money(p.price)} × ${p.qty}
+        </span>
+        <button onclick="removeItem(${i})">
+          Remover
+        </button>
       </div>
     `).join('') : '<p>Sua sacola está vazia.</p>';
 
-  const total = cart.reduce((sum,p)=>sum+p.price*p.qty,0);
+  const total = cart.reduce(
+    (sum,p)=>sum+p.price*p.qty,0
+  );
+
   document.getElementById('total').textContent =
     'Total: '+money(total);
 }
@@ -295,14 +456,20 @@ function finishOrder() {
     return;
   }
 
-  const total = cart.reduce((sum,p)=>sum+p.price*p.qty,0);
-  let message = 'Olá! Vim pelo site AMAND.ARTESS e gostaria de fazer este pedido:\n\n';
+  const total = cart.reduce(
+    (sum,p)=>sum+p.price*p.qty,0
+  );
+
+  let message =
+    'Olá! Vim pelo site AMAND.ARTESS e gostaria de fazer este pedido:\n\n';
 
   cart.forEach(p=>{
-    message += `${p.qty}x ${p.name} - ${money(p.price*p.qty)}\n`;
+    message +=
+      `${p.qty}x ${p.name} - ${money(p.price*p.qty)}\n`;
   });
 
-  message += `\nTotal: ${money(total)}\nGostaria de confirmar a disponibilidade.`;
+  message +=
+    `\nTotal: ${money(total)}\nGostaria de confirmar a disponibilidade.`;
 
   window.open(
     'https://wa.me/556984257798?text='+encodeURIComponent(message),
@@ -312,6 +479,8 @@ function finishOrder() {
 
 renderProducts();
 renderCart();
+
 </script>
+
 </body>
 </html>
