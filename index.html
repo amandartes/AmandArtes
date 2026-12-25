@@ -131,10 +131,6 @@ section { padding:35px 18px; }
   font-weight:bold;
 }
 
-.product-colors {
-  color:var(--texto);
-}
-
 .add {
   padding:10px 13px;
   font-size:13px;
@@ -159,9 +155,7 @@ section { padding:35px 18px; }
   font-size:14px;
 }
 
-.placeholder span {
-  font-size:38px;
-}
+.placeholder span { font-size:38px; }
 
 .empty {
   text-align:center;
@@ -317,7 +311,7 @@ footer {
 
 <script>
 
-// CADASTRO DOS PRODUTOS
+// PRODUTOS DA LOJA
 const products = [
   {
     id:1,
@@ -360,20 +354,13 @@ function renderProducts() {
       }
 
       <h3>${p.name}</h3>
-
-      <p class="product-colors">
-        Cores: ${p.colors}
-      </p>
-
-      <p class="product-price">
-        ${money(p.price)}
-      </p>
+      <p>Cores: ${p.colors}</p>
+      <p class="product-price">${money(p.price)}</p>
 
       <p class="product-stock">
         ${p.stock > 0
           ? `Disponível: ${p.stock} jogos`
-          : 'Esgotado'
-        }
+          : 'Esgotado'}
       </p>
 
       <button class="add"
